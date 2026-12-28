@@ -20,7 +20,7 @@
     {
       "matches": ["*://*.reddit.com/r/MovieSuggestions/comments/*"],
       "css": ["assets/content.css"],
-      "js": ["utils.js", "cacheService.js", "apiProvider.js", "content.js"]
+      "js": ["stopWords.js", "utils.js", "cacheService.js", "apiProvider.js", "content.js"]
     }
   ]
 }
